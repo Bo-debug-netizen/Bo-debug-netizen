@@ -1,6 +1,6 @@
 ### Bo Yu
 
-I help organisations turn EU and cross-border obligations in sustainability, supply chains, data and AI into clear ownership, workable controls and defensible evidence. Sixteen years in industry and advisory. Founder of [Futureproof Solutions](https://www.futureproofsolutions.fr/?lang=en) and LL.M. candidate in Privacy, Cybersecurity and Data Management at Maastricht University.
+I help organisations turn EU and cross-border obligations in sustainability, supply chains, data and AI into clear ownership, workable controls and defensible evidence. Sixteen years in industry and advisory. Founder of [Futureproof Solutions](https://www.futureproofsolutions.fr/?lang=en) and part-time Advanced LL.M. candidate in Privacy, Cybersecurity and Data Management at Maastricht University.
 
 #### What I build
 
