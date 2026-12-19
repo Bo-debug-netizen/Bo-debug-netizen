@@ -8,7 +8,7 @@ I help organisations turn EU and cross-border obligations in sustainability, sup
 
 #### What I write
 
-- [Insights](https://www.futureproofsolutions.fr/insights) on sustainability reporting, due diligence and AI governance
+- [Insights](https://www.futureproofsolutions.fr/insights) on sustainability, climate transition, human rights due diligence, privacy, data governance and AI safety
 - Essays on LinkedIn, most recently on China's AI Safety Governance Framework 3.0
 
 #### Where to find me
